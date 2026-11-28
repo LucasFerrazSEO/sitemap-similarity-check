@@ -1,4 +1,4 @@
-[English](README.md) · **Português (Brasil)**
+[English](README.md) · **Português (Brasil)** · [Español](README.es.md)
 
 # sitemap-similarity-check
 
@@ -23,6 +23,8 @@ dele.
 - [Perguntas frequentes](#perguntas-frequentes)
 - [Limitações](#limitações)
 - [Método e origem](#método-e-origem)
+- [Saiba mais](#saiba-mais)
+- [Repositórios relacionados](#repositórios-relacionados)
 - [Como contribuir](#como-contribuir)
 - [Autor](#autor)
 - [Licença](#licença)
@@ -231,6 +233,23 @@ de canibalização do site e para revisar páginas de região e de nicho
 montadas sobre template antes de publicar. A versão pública não tem
 nenhuma regra específica de site: a remoção de interface usa padrões
 genéricos, e todo limiar é parâmetro.
+
+## Saiba mais
+
+Estas páginas explicam o assunto com mais profundidade.
+
+- [Embeddings e busca semântica em SEO na prática](https://lucasferraz.com/blog/embeddings-e-busca-semantica/) (artigo no lucasferraz.com): vetores, similaridade de cosseno e o que o Google documenta sobre busca semântica, com um teste em Python para auditar conteúdo.
+- [Similaridade de cosseno entre textos e páginas](https://lucasferrazseo.com/ferramentas/similaridade-de-cosseno/) (ferramenta on-line gratuita da Lucas Ferraz SEO): similaridade de cosseno entre dois textos ou duas URLs no navegador, com frequência, TF-IDF e trechos repetidos.
+
+## Repositórios relacionados
+
+Outros repositórios de código aberto do mesmo autor:
+
+- [sitemap-lastmod-audit](https://github.com/LucasFerrazSEO/sitemap-lastmod-audit): Auditoria da precisão do lastmod do sitemap: datas de build, valores inválidos ou futuros, divergência com a página.
+- [gsc-cannibalization-finder](https://github.com/LucasFerrazSEO/gsc-cannibalization-finder): Encontra consultas do Google Search Console divididas entre duas ou mais URLs do site.
+- [serp-overlap](https://github.com/LucasFerrazSEO/serp-overlap): CLI que compara o top 10 de duas ou mais buscas para dizer se uma página atende todas.
+- [internal-link-audit](https://github.com/LucasFerrazSEO/internal-link-audit): Crawler educado de links internos: páginas órfãs, profundidade, âncoras genéricas, nofollow e redirecionamentos.
+- [keyword-density-report](https://github.com/LucasFerrazSEO/keyword-density-report): CLI de densidade de palavra-chave e n-gramas mais frequentes, ajustada para o português do Brasil.
 
 ## Como contribuir
 
