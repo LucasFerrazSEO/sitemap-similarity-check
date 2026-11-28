@@ -1,4 +1,4 @@
-**English** · [Português (Brasil)](README.pt-BR.md)
+**English** · [Português (Brasil)](README.pt-BR.md) · [Español](README.es.md)
 
 # sitemap-similarity-check
 
@@ -26,6 +26,8 @@ simplified RSLP stemmer for Brazilian Portuguese are built in, and
 - [FAQ](#faq)
 - [Limitations](#limitations)
 - [Methodology](#methodology)
+- [Learn more](#learn-more)
+- [Related repositories](#related-repositories)
 - [Contributing](#contributing)
 - [Author](#author)
 - [License](#license)
@@ -231,6 +233,23 @@ The tool generalizes an internal shingle check used at
 cannibalization rule and to review city and niche pages built on a template
 before publishing. The public version has no site-specific rule: interface
 removal uses generic patterns, and every threshold is a parameter.
+
+## Learn more
+
+These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+
+- [Embeddings e busca semântica em SEO na prática](https://lucasferraz.com/blog/embeddings-e-busca-semantica/) (article on lucasferraz.com): vectors, cosine similarity and what Google documents about semantic search, with a Python test to audit content.
+- [Similaridade de cosseno entre textos e páginas](https://lucasferrazseo.com/ferramentas/similaridade-de-cosseno/) (free online tool, Lucas Ferraz SEO): cosine similarity between two texts or two URLs in the browser, with frequency, TF-IDF and repeated passages.
+
+## Related repositories
+
+Other open source repositories by the same author:
+
+- [sitemap-lastmod-audit](https://github.com/LucasFerrazSEO/sitemap-lastmod-audit): Audit of sitemap lastmod accuracy: build-time dates, invalid or future values, live date mismatches.
+- [gsc-cannibalization-finder](https://github.com/LucasFerrazSEO/gsc-cannibalization-finder): Finds Google Search Console queries split across two or more URLs of a site.
+- [serp-overlap](https://github.com/LucasFerrazSEO/serp-overlap): CLI that compares the top 10 of two or more searches to tell whether one page can serve them.
+- [internal-link-audit](https://github.com/LucasFerrazSEO/internal-link-audit): Polite internal link crawler: orphans, depth, generic anchors, nofollow and redirects.
+- [keyword-density-report](https://github.com/LucasFerrazSEO/keyword-density-report): CLI for keyword density and top n-grams, tuned for Brazilian Portuguese.
 
 ## Contributing
 
