@@ -18,8 +18,28 @@ The tool prints its report in Brazilian Portuguese. Stopwords and a
 simplified RSLP stemmer for Brazilian Portuguese are built in, and
 `--lang en` switches to English stopwords.
 
+## At a glance
+
+| | |
+|---|---|
+| What it is | Command-line near-duplicate content checker over a sitemap |
+| Who it is for | SEO professionals and editors reviewing template pages (city, niche, service variations), developers in CI/CD |
+| Problem it solves | Template pages with the same text and different titles compete for the same search and offer no passage of their own |
+| What it checks | Page against page (TF-IDF cosine), section against section, title and H1 (Jaccard), template text, optional semantic reading |
+| Input | Sitemap, sitemap index, `.xml.gz`, `robots.txt`, URL list (`--urls`) or local HTML folder (`--html-dir`) |
+| Output | Terminal report, CSV of pairs, JSON, exit code 1 with `--strict` |
+| Requirements | Python 3.9+, requests, beautifulsoup4, lxml (sentence-transformers optional for `--semantic`) |
+| Runs on | Your machine, downloading the public pages with a polite crawl, with no data sent anywhere |
+| Report language | Brazilian Portuguese (stopwords and stemmer for Portuguese, `--lang en` for English) |
+| Limitations | Lexical similarity does not judge quality or search intent, and interface removal is heuristic |
+| License | MIT |
+| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Online version | [Similaridade de cosseno entre textos e páginas](https://lucasferrazseo.com/ferramentas/similaridade-de-cosseno/) |
+| How to cite | `Cite this repository` (`CITATION.cff`) |
+
 ## Contents
 
+- [At a glance](#at-a-glance)
 - [Background](#background)
 - [What it checks](#what-it-checks)
 - [Requirements](#requirements)
