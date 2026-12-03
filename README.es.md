@@ -13,6 +13,8 @@ cookies, botones para compartir, breadcrumb) y separa el texto que se repite
 en la mayoría de las páginas, para que puedas ver tanto el texto propio de
 la página como la plantilla que lo rodea.
 
+Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+
 La herramienta imprime su informe en portugués de Brasil. Incluye stopwords
 y un stemmer RSLP simplificado para el portugués de Brasil, y `--lang en`
 cambia a stopwords en inglés.

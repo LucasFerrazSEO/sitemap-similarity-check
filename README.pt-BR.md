@@ -13,6 +13,8 @@ de compartilhar, breadcrumb) e separa o texto que se repete na maioria das
 páginas, para você ver o texto próprio de cada página e o template em volta
 dele.
 
+Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+
 ## Sumário
 
 - [Contexto](#contexto)

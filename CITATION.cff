@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+type: software
+title: "sitemap-similarity-check"
+abstract: "Duplicate content checker for a sitemap: finds near-duplicate pages, repeated sections and similar titles with TF-IDF and MinHash, template boilerplate removed. Python CLI, MIT, by Lucas Ferraz."
+authors:
+  - family-names: Ferraz
+    given-names: Lucas
+    orcid: "https://orcid.org/0009-0004-1265-7226"
+    website: "https://lucasferraz.com"
+license: MIT
+repository-code: "https://github.com/LucasFerrazSEO/sitemap-similarity-check"
+url: "https://lucasferraz.com/blog/embeddings-e-busca-semantica/"
+keywords:
+  - cannibalization
+  - cli
+  - content-audit
+  - cosine-similarity
+  - duplicate-content
+  - minhash
+  - python
+  - seo
+  - sitemap
+  - technical-seo
+  - tf-idf
