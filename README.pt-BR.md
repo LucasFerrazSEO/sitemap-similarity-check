@@ -30,7 +30,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | Idioma do relatório | Português do Brasil (stopwords e stemmer para português, `--lang en` para inglês) |
 | Limitações | Similaridade léxica não julga qualidade nem intenção de busca, e a remoção da interface é heurística |
 | Licença | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO de Belo Horizonte que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
 | Versão online | [Similaridade de cosseno entre textos e páginas](https://lucasferrazseo.com/ferramentas/similaridade-de-cosseno/) |
 | Como citar | `Cite this repository` (`CITATION.cff`) |
 
