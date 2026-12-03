@@ -34,7 +34,7 @@ cambia a stopwords en inglés.
 | Idioma del informe | Portugués de Brasil (stopwords y stemmer para portugués, `--lang en` para inglés) |
 | Limitaciones | La similitud léxica no juzga la calidad ni la intención de búsqueda, y la eliminación de la interfaz es heurística |
 | Licencia | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
 | Versión en línea | [Similaridade de cosseno entre textos e páginas](https://lucasferrazseo.com/ferramentas/similaridade-de-cosseno/) |
 | Cómo citar | `Cite this repository` (`CITATION.cff`) |
 
