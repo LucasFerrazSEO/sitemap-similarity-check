@@ -15,8 +15,28 @@ dele.
 
 Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
+## Resumo rápido
+
+| | |
+|---|---|
+| O que é | Ferramenta de linha de comando que encontra conteúdo quase duplicado em um sitemap |
+| Para quem é | Profissionais de SEO e editores que revisam páginas de template (cidade, nicho, variação de serviço), desenvolvedores em CI/CD |
+| Problema que resolve | Páginas de template com o mesmo texto e títulos diferentes disputam a mesma busca e não oferecem trecho próprio |
+| O que verifica | Página com página (cosseno TF-IDF), seção com seção, título e H1 (Jaccard), texto de template, leitura semântica opcional |
+| Entrada | Sitemap, sitemap index, `.xml.gz`, `robots.txt`, lista de URLs (`--urls`) ou pasta de HTML local (`--html-dir`) |
+| Saída | Relatório no terminal, CSV de pares, JSON, código de saída 1 com `--strict` |
+| Requisitos | Python 3.9+, requests, beautifulsoup4, lxml (sentence-transformers opcional para `--semantic`) |
+| Onde roda | Na sua máquina, baixando as páginas públicas com crawl educado, sem enviar dados a lugar nenhum |
+| Idioma do relatório | Português do Brasil (stopwords e stemmer para português, `--lang en` para inglês) |
+| Limitações | Similaridade léxica não julga qualidade nem intenção de busca, e a remoção da interface é heurística |
+| Licença | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Versão online | [Similaridade de cosseno entre textos e páginas](https://lucasferrazseo.com/ferramentas/similaridade-de-cosseno/) |
+| Como citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Sumário
 
+- [Resumo rápido](#resumo-rápido)
 - [Contexto](#contexto)
 - [O que a ferramenta verifica](#o-que-a-ferramenta-verifica)
 - [Requisitos](#requisitos)

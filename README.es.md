@@ -19,8 +19,28 @@ La herramienta imprime su informe en portugués de Brasil. Incluye stopwords
 y un stemmer RSLP simplificado para el portugués de Brasil, y `--lang en`
 cambia a stopwords en inglés.
 
+## De un vistazo
+
+| | |
+|---|---|
+| Qué es | Herramienta de línea de comandos que detecta contenido casi duplicado en un sitemap |
+| Para quién es | Profesionales de SEO y editores que revisan páginas de plantilla (ciudad, nicho, variaciones de servicio), desarrolladores en CI/CD |
+| Problema que resuelve | Las páginas de plantilla con el mismo texto y títulos distintos compiten por la misma búsqueda y no ofrecen un fragmento propio |
+| Qué verifica | Página contra página (coseno TF-IDF), sección contra sección, título y H1 (Jaccard), texto de plantilla, lectura semántica opcional |
+| Entrada | Sitemap, índice de sitemaps, `.xml.gz`, `robots.txt`, lista de URL (`--urls`) o carpeta de HTML local (`--html-dir`) |
+| Salida | Informe en la terminal, CSV de pares, JSON, código de salida 1 con `--strict` |
+| Requisitos | Python 3.9+, requests, beautifulsoup4, lxml (sentence-transformers opcional para `--semantic`) |
+| Dónde se ejecuta | En tu máquina, descargando las páginas públicas con un rastreo cortés, sin enviar datos a ningún sitio |
+| Idioma del informe | Portugués de Brasil (stopwords y stemmer para portugués, `--lang en` para inglés) |
+| Limitaciones | La similitud léxica no juzga la calidad ni la intención de búsqueda, y la eliminación de la interfaz es heurística |
+| Licencia | MIT |
+| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)) |
+| Versión en línea | [Similaridade de cosseno entre textos e páginas](https://lucasferrazseo.com/ferramentas/similaridade-de-cosseno/) |
+| Cómo citar | `Cite this repository` (`CITATION.cff`) |
+
 ## Contenido
 
+- [De un vistazo](#de-un-vistazo)
 - [Antecedentes](#antecedentes)
 - [Qué verifica](#qué-verifica)
 - [Requisitos](#requisitos)
