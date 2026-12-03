@@ -12,6 +12,8 @@ interface (menu, header, footer, sidebar, cookie banner, share buttons,
 breadcrumb) and separates the text that repeats across most pages, so you
 can see both the page's own text and the template around it.
 
+Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+
 The tool prints its report in Brazilian Portuguese. Stopwords and a
 simplified RSLP stemmer for Brazilian Portuguese are built in, and
 `--lang en` switches to English stopwords.
