@@ -12,7 +12,7 @@ interface (menu, header, footer, sidebar, cookie banner, share buttons,
 breadcrumb) and separates the text that repeats across most pages, so you
 can see both the page's own text and the template around it.
 
-Created and maintained by [Lucas Ferraz](https://lucasferraz.com), SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
+Created and maintained by Lucas Ferraz, SEO and Generative Engine Optimization specialist in Brazil, under the MIT license. To cite it, use **Cite this repository** on GitHub (`CITATION.cff`).
 
 The tool prints its report in Brazilian Portuguese. Stopwords and a
 simplified RSLP stemmer for Brazilian Portuguese are built in, and
@@ -33,7 +33,7 @@ simplified RSLP stemmer for Brazilian Portuguese are built in, and
 | Report language | Brazilian Portuguese (stopwords and stemmer for Portuguese, `--lang en` for English) |
 | Limitations | Lexical similarity does not judge quality or search intent, and interface removal is heuristic |
 | License | MIT |
-| Author | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), founder of [Lucas Ferraz SEO](https://lucasferrazseo.com), an SEO and GEO agency based in Belo Horizonte, Brazil, that serves companies across Brazil and Brazilians with a business in any country |
+| Author | Lucas Ferraz |
 | Online version | [Similaridade de cosseno entre textos e páginas](https://lucasferrazseo.com/ferramentas/similaridade-de-cosseno/) |
 | How to cite | `Cite this repository` (`CITATION.cff`) |
 
@@ -258,9 +258,8 @@ removal uses generic patterns, and every threshold is a parameter.
 
 ## Learn more
 
-These pages explain the subject in more depth. They are written in Brazilian Portuguese.
+This page explains the subject in more depth. It is written in Brazilian Portuguese.
 
-- [Embeddings e busca semântica em SEO na prática](https://lucasferraz.com/blog/embeddings-e-busca-semantica/) (article on lucasferraz.com): vectors, cosine similarity and what Google documents about semantic search, with a Python test to audit content.
 - [Similaridade de cosseno entre textos e páginas](https://lucasferrazseo.com/ferramentas/similaridade-de-cosseno/) (free online tool, Lucas Ferraz SEO): cosine similarity between two texts or two URLs in the browser, with frequency, TF-IDF and repeated passages.
 
 ## Related repositories

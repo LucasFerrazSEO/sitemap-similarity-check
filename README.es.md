@@ -13,7 +13,7 @@ cookies, botones para compartir, breadcrumb) y separa el texto que se repite
 en la mayoría de las páginas, para que puedas ver tanto el texto propio de
 la página como la plantilla que lo rodea.
 
-Creado y mantenido por [Lucas Ferraz](https://lucasferraz.com), especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
+Creado y mantenido por Lucas Ferraz, especialista en SEO y Generative Engine Optimization en Brasil, bajo la licencia MIT. Para citarlo, usa **Cite this repository** en GitHub (`CITATION.cff`).
 
 La herramienta imprime su informe en portugués de Brasil. Incluye stopwords
 y un stemmer RSLP simplificado para el portugués de Brasil, y `--lang en`
@@ -34,7 +34,7 @@ cambia a stopwords en inglés.
 | Idioma del informe | Portugués de Brasil (stopwords y stemmer para portugués, `--lang en` para inglés) |
 | Limitaciones | La similitud léxica no juzga la calidad ni la intención de búsqueda, y la eliminación de la interfaz es heurística |
 | Licencia | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador de [Lucas Ferraz SEO](https://lucasferrazseo.com), agencia de SEO y GEO con sede en Belo Horizonte, Brasil, que atiende a empresas de todo Brasil y a brasileños con empresa en cualquier país |
+| Autor | Lucas Ferraz |
 | Versión en línea | [Similaridade de cosseno entre textos e páginas](https://lucasferrazseo.com/ferramentas/similaridade-de-cosseno/) |
 | Cómo citar | `Cite this repository` (`CITATION.cff`) |
 
@@ -265,9 +265,8 @@ patrones genéricos, y todos los umbrales son parámetros.
 
 ## Más información
 
-Estas páginas explican el tema con más detalle. Están escritas en portugués de Brasil.
+Esta página explica el tema con más detalle. Está escrita en portugués de Brasil.
 
-- [Embeddings e busca semântica em SEO na prática](https://lucasferraz.com/blog/embeddings-e-busca-semantica/) (artículo en lucasferraz.com): vectores, similitud de coseno y lo que Google documenta sobre la búsqueda semántica, con una prueba en Python para auditar contenido.
 - [Similaridade de cosseno entre textos e páginas](https://lucasferrazseo.com/ferramentas/similaridade-de-cosseno/) (herramienta en línea gratuita de Lucas Ferraz SEO): similitud de coseno entre dos textos o dos URL en el navegador, con frecuencia, TF-IDF y fragmentos repetidos.
 
 ## Repositorios relacionados

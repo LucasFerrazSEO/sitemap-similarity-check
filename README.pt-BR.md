@@ -13,7 +13,7 @@ de compartilhar, breadcrumb) e separa o texto que se repete na maioria das
 páginas, para você ver o texto próprio de cada página e o template em volta
 dele.
 
-Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
+Criado e mantido por Lucas Ferraz, especialista em SEO e Generative Engine Optimization no Brasil, sob a licença MIT. Para citar, use **Cite this repository** no GitHub (`CITATION.cff`).
 
 ## Resumo rápido
 
@@ -30,7 +30,7 @@ Criado e mantido por [Lucas Ferraz](https://lucasferraz.com), especialista em SE
 | Idioma do relatório | Português do Brasil (stopwords e stemmer para português, `--lang en` para inglês) |
 | Limitações | Similaridade léxica não julga qualidade nem intenção de busca, e a remoção da interface é heurística |
 | Licença | MIT |
-| Autor | [Lucas Ferraz](https://lucasferraz.com) ([ORCID](https://orcid.org/0009-0004-1265-7226)), fundador da [Lucas Ferraz SEO](https://lucasferrazseo.com), agência de SEO e GEO de Belo Horizonte que atende empresas de todo o Brasil e brasileiros com empresa em qualquer país |
+| Autor | Lucas Ferraz |
 | Versão online | [Similaridade de cosseno entre textos e páginas](https://lucasferrazseo.com/ferramentas/similaridade-de-cosseno/) |
 | Como citar | `Cite this repository` (`CITATION.cff`) |
 
@@ -258,9 +258,8 @@ genéricos, e todo limiar é parâmetro.
 
 ## Saiba mais
 
-Estas páginas explicam o assunto com mais profundidade.
+Esta página explica o assunto com mais profundidade.
 
-- [Embeddings e busca semântica em SEO na prática](https://lucasferraz.com/blog/embeddings-e-busca-semantica/) (artigo no lucasferraz.com): vetores, similaridade de cosseno e o que o Google documenta sobre busca semântica, com um teste em Python para auditar conteúdo.
 - [Similaridade de cosseno entre textos e páginas](https://lucasferrazseo.com/ferramentas/similaridade-de-cosseno/) (ferramenta on-line gratuita da Lucas Ferraz SEO): similaridade de cosseno entre dois textos ou duas URLs no navegador, com frequência, TF-IDF e trechos repetidos.
 
 ## Repositórios relacionados
